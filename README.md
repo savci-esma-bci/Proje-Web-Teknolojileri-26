@@ -8,7 +8,6 @@
 <br>
 
 **Öğrenci Adı Soyadı:** Esma Nur Savcı  
-**Öğrenci Numarası:** B251210008 
   
 **Github Repository Linki:** [https://github.com/savci-esma-bci/Proje-Web-Teknolojileri-26.git](https://github.com/savci-esma-bci/Proje-Web-Teknolojileri-26)
 
